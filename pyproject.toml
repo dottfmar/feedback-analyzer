@@ -1,0 +1,29 @@
+[project]
+name = "sentiment-analyzer"
+version = "0.1.0"
+description = "Feedback sentiment analyzer"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "black>=26.5.1",
+    "fastapi>=0.136.3",
+    "flake8>=7.3.0",
+    "isort>=8.0.1",
+    "pydentic>=0.0.1.dev3",
+    "torch>=2.12.0",
+    "transformers>=5.11.0",
+    "uvicorn>=0.49.0",
+]
+
+[tool.black]
+line-length = 88
+target-version = ["py310"]
+extend-exclude = "(\\.venv|venv)"
+
+[tool.isort]
+profile = "black"
+multi_line_output = 3
+include_trailing_comma = true
+use_parentheses = true
+line_length = 121
+skip = [".venv", "venv"]
